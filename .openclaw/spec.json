@@ -1,0 +1,15 @@
+{
+  "project_name": "re-prompt-to-video-live",
+  "description": "audio gen not working",
+  "features": [],
+  "is_update": false,
+  "existing_project": null,
+  "design_notes": "",
+  "has_dynamic_features": false,
+  "stack_tags": [
+    "nextjs",
+    "tailwind",
+    "typescript"
+  ],
+  "reference_content": ""
+}
